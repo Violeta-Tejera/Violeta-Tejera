@@ -3,7 +3,7 @@
 ## About me:
 
 - I obtained a BEng in Computer Science from the Universidad Autónoma de Madrid in 2025.
-- I'm currently finishing a MSc in Data Science in that same university while I work as a Research Assistant in Grupo de Aprendizaje Automático.
+- I'm currently finishing a MSc in Data Science in said university while I work as a Research Assistant in Grupo de Aprendizaje Automático.
 - I'm passionate about Machine Learning, Robotics and Open-Source, and love researching about many different topics besides my special interests.
 - I aim to begin a PhD in Computer Science by March 2027.
 <div align="center">
